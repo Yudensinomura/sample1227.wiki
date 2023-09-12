@@ -1,1 +1,7 @@
-Welcome to the sample1227 wiki!
+### cd
+ ディレクトリを変える
+　例）cd sample
+      cd.. (一つ上のディレクトリへ移動）
+### ls
+ ディレクトリの中のファイルを表示する
+　例）　ls
